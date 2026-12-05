@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 打包产物（保留 bin/ 下已发布 exe）
+build/
+dist/
+*.spec
+_internal/
+
+# 调试与临时文件
+_*.py
+_*.png
+_*.txt
+_*.json
+_*.pkl
+_man/
+_vfit/
+*.log
+*.tmp
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
