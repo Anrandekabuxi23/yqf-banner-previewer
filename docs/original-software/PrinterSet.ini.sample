@@ -1,0 +1,38 @@
+; ---------------------------------------------------------------
+; PrinterSet.ini 脱敏示例
+; 原始文件中的打印机编号、序列号已替换为占位符，其余字段与取值
+; 保持与真实配置一致，仅用于说明字段含义。
+; 编码：原文件为 GBK，本示例为 UTF-8。
+; ---------------------------------------------------------------
+[PRINTERTYPE]
+NAME=色带打印机
+[PRINTER]
+MODE=NET
+IP=<printer-id>
+HOT=16
+COMPRESS=先传后打
+SPEED=140m/h
+QUOTIETY=1.000
+NUM=1
+WORKMODE=NormalWorkMode
+NUMBER=2
+[TIME]
+YEAR=2026
+MONTH=10
+DAY=17
+
+[SERIAL]
+curIdx=0
+count=1
+Serial0=<serial-0>
+Number0=2
+Alias0=2
+Serial1=<serial-1>
+Number1=2
+Alias1=2
+Serial2=<serial-2>
+Number2=3
+Alias2=3
+Serial3=<serial-3>
+Number3=4
+Alias3=4
